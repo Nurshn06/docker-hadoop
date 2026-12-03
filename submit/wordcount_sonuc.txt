@@ -1,0 +1,4 @@
+analizi	1
+docker	1
+hadoop	1
+veri	2
